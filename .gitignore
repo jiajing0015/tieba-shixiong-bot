@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 本地依赖/临时目录
+libs/
+wheels/
+tmp/
+tmplibs/
+tmptest/
+
+# 环境配置：真实 .env 含 API key，不入库；.env.example 是模板，保留
+.env
+.env.*
+!.env.example
+
+# 乱七八糟的临时目录
+pip-*/
